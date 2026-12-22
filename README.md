@@ -2,9 +2,9 @@
 
 Computer Science undergraduate at IIIT Pune · B.Tech, 2024–2028
 
-I build software with a focus on backend systems and full-stack applications. I enjoy solving problems, connecting APIs with user interfaces, and exploring how machine learning can support practical tools.
+I build backend systems and full-stack applications, with an interest in designing APIs, developing application logic, and building practical software solutions.
 
-Currently learning transformer architectures, generative AI, and the fundamentals of large language models.
+Having completed foundational studies in Machine Learning, I'm pursuing an ML Honors track and currently exploring Generative AI, Large Language Models, and LangChain to understand and build AI-powered applications.
 
 ## Featured Projects
 
